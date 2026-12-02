@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-11-20'
+  last_updated: '2026-12-03'
 papers:
   WveMircAAAAJ:0EnyYjriUFMC:
-    citations: 10
+    citations: 14
     title: 'CSC-MPPI: A Novel Constrained MPPI Framework with DBSCAN for Reliable Obstacle Avoidance'
     year: '2025'
   WveMircAAAAJ:IjCSPb-OGe4C:
@@ -10,7 +10,7 @@ papers:
     title: 볼트와 체결 도구의 끼임 극복을 위한 제어 전략
     year: '2021'
   WveMircAAAAJ:LkGwnXOMwfcC:
-    citations: 30
+    citations: 31
     title: Motion Planning of Mobile Manipulator for Navigation Including Door Traversal
     year: '2023'
   WveMircAAAAJ:Se3iqnhoufwC:
@@ -18,11 +18,11 @@ papers:
     title: Whole-body Motion Planning of Dual-Arm Mobile Manipulator for Compensating for Door Reaction Force
     year: '2024'
   WveMircAAAAJ:UeHWp8X0CEIC:
-    citations: 21
+    citations: 22
     title: Reactive Self-Collision Avoidance for a Differentially Driven Mobile Manipulator
     year: '2021'
   WveMircAAAAJ:UebtZRa9Y70C:
-    citations: 17
+    citations: 18
     title: 'Intuitive and Interactive Robotic Avatar System for Tele-Existence: TEAM SNU in the ANA Avatar XPRIZE Finals'
     year: '2025'
   WveMircAAAAJ:WF5omc3nYNoC:
@@ -62,7 +62,7 @@ papers:
     title: Whole-body Control of Non-holonomic Mobile Manipulator Based on Hierarchical Quadratic Programming and Continuous Task Transition
     year: '2019'
   WveMircAAAAJ:u5HHmVD_uO8C:
-    citations: 74
+    citations: 75
     title: Continuous Task Transition Approach for Robot Controller Based on Hierarchical Quadratic Programming
     year: '2019'
   WveMircAAAAJ:ufrVoPGSRksC:
