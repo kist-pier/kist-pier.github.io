@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-12-03'
+  last_updated: '2026-12-07'
 papers:
   WveMircAAAAJ:0EnyYjriUFMC:
-    citations: 14
+    citations: 16
     title: 'CSC-MPPI: A Novel Constrained MPPI Framework with DBSCAN for Reliable Obstacle Avoidance'
     year: '2025'
   WveMircAAAAJ:IjCSPb-OGe4C:
@@ -26,7 +26,7 @@ papers:
     title: 'Intuitive and Interactive Robotic Avatar System for Tele-Existence: TEAM SNU in the ANA Avatar XPRIZE Finals'
     year: '2025'
   WveMircAAAAJ:WF5omc3nYNoC:
-    citations: 41
+    citations: 42
     title: Motion Planning for Closed-Chain Constraints Based on Probabilistic Roadmap With Improved Connectivity
     year: '2022'
   WveMircAAAAJ:Y0pCki6q_DkC:
@@ -38,7 +38,7 @@ papers:
     title: Redundant Manipulators
     year: '2021'
   WveMircAAAAJ:d1gkVwhDpl0C:
-    citations: 3
+    citations: 4
     title: A Unified Framework for Overcoming Motion Constraints of Robots Using Task Transition Algorithm
     year: '2018'
   WveMircAAAAJ:eQOLeE2rZwMC:
@@ -66,7 +66,7 @@ papers:
     title: Continuous Task Transition Approach for Robot Controller Based on Hierarchical Quadratic Programming
     year: '2019'
   WveMircAAAAJ:ufrVoPGSRksC:
-    citations: 4
+    citations: 5
     title: 'Weighted Hierarchical Quadratic Programming: Assigning Individual Joint Weights for Each Task Priority'
     year: '2022'
   WveMircAAAAJ:zYLM7Y9cAGgC:
