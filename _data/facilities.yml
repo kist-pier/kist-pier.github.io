@@ -10,5 +10,6 @@ facilities:
       - "RTX PRO 4000 (Blackwell) × 5EA"
       - "RTX PRO 6000 (Blackwell) × 8EA"
       - "A6000 × 10EA"
-      - "RTX 5090 x 2EA"
+      - "RTX 5090 x 3EA"
       - "H200 x 8EA"
+      - "Jetson AGX Thor x 1EA"
