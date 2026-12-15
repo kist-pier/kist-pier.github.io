@@ -6,6 +6,12 @@ description: Get in touch with the PIER Lab at KIST.
 nav: true
 nav_order: 5
 _styles: |
+  .contact-language-switch { display: flex; gap: .25rem; width: fit-content; padding: .25rem; background: #eef0ff; border-radius: 8px; margin-bottom: 1.25rem; }
+  .contact-language-switch[hidden], .contact-page [hidden] { display: none !important; }
+  .contact-language-switch button { border: 0; border-radius: 6px; background: transparent; color: #555; padding: .4rem .85rem; font: inherit; font-size: .875rem; cursor: pointer; }
+  .contact-language-switch button[aria-pressed="true"] { background: #2d3a8c; color: white; font-weight: 600; }
+  .contact-language-switch button:focus-visible { outline: 2px solid #2d3a8c; outline-offset: 3px; }
+  .contact-page [lang="ko"] { word-break: keep-all; overflow-wrap: anywhere; }
   .contact-page .contact-icon { margin-right: .5rem; }
   .contact-page .hiring-footer a { color: #2d3a8c; }
   .contact-page a:focus-visible, .contact-page summary:focus-visible { outline: 2px solid #2d3a8c; outline-offset: 4px; }
@@ -55,7 +61,28 @@ I have attached my CV / resume and academic transcripts (student applicants).
 Best regards,
 Your Name{% endcapture %}
 
+{% capture application_subject_ko %}[PIER Lab 지원] 지원 분야 - 이름{% endcapture %}
+{% capture application_body_ko %}장근우 박사님께,
+
+이름:
+현재 소속 / 학위:
+희망 지원 분야:
+연구 관심 및 지원 동기:
+참여 가능한 시작일 및 기간:
+논문·코드·프로젝트 링크 (해당 시):
+
+이력서와 성적증명서(학생 지원자)를 첨부합니다.
+
+감사합니다.
+이름{% endcapture %}
+
+<div class="contact-language-switch" role="group" aria-label="Contact language / 연락처 언어" hidden>
+  <button type="button" data-language="en" lang="en" aria-pressed="true" aria-controls="contact-content-en">EN</button>
+  <button type="button" data-language="ko" lang="ko" aria-pressed="false" aria-controls="contact-content-ko">한국어</button>
+</div>
 <div class="contact-page">
+  <div id="contact-content-en" data-contact-lang="en" lang="en">
+
   <div class="contact-grid">
     <section class="contact-card" aria-labelledby="contact-location">
       <h3 id="contact-location"><i class="fa-solid fa-location-dot contact-icon" aria-hidden="true"></i>Location</h3>
@@ -134,4 +161,137 @@ Your Name{% endcapture %}
     </div>
   </section>
 
+  </div>
+  <div id="contact-content-ko" data-contact-lang="ko" lang="ko" hidden>
+
+  <div class="contact-grid">
+    <section class="contact-card" aria-labelledby="contact-location-ko">
+      <h3 id="contact-location-ko"><i class="fa-solid fa-location-dot contact-icon" aria-hidden="true"></i>위치</h3>
+      <p>PIER Lab · 물리 지능 및 체화 로보틱스 연구실<br>한국과학기술연구원(KIST) 휴머노이드연구단<br>서울특별시 성북구 화랑로14길 5 (02792)</p>
+      <p class="contact-spacing"><strong>연구실</strong> — L08동 4층 8426호<br><strong>연구책임자 사무실</strong> — L08동 3층 8310호</p>
+      <p class="contact-spacing"><a href="https://www.google.com/maps/search/?api=1&amp;query=Korea+Institute+of+Science+and+Technology+5+Hwarang-ro+14-gil+Seoul" target="_blank" rel="noopener noreferrer">지도에서 보기 <span aria-hidden="true">↗</span></a></p>
+    </section>
+    <section class="contact-card contact-apply" aria-labelledby="contact-pi-ko">
+      <h3 id="contact-pi-ko"><i class="fa-solid fa-envelope contact-icon" aria-hidden="true"></i>이메일 및 지원 방법</h3>
+      <p>연구책임자: <a href="mailto:jang90@kist.re.kr">jang90@kist.re.kr</a><br>장근우 박사 · Keunwoo Jang</p>
+      <div class="contact-apply-details">
+        <p>희망 지원 분야와 연구 주제, 참여 가능한 시작일을 함께 보내주세요.</p>
+        <ul class="apply-list">
+          <li>이력서(CV) 및 간단한 연구 관심·지원 동기</li>
+          <li>성적증명서 (학생 지원자)</li>
+          <li>논문·코드·프로젝트 링크 (해당 시)</li>
+        </ul>
+        <p class="mail-template"><strong>메일 제목</strong><br>[PIER Lab 지원] 지원 분야 - 이름</p>
+        <p class="apply-action"><a class="position-apply-btn contact-button" href="mailto:jang90@kist.re.kr?subject={{ application_subject_ko | strip | uri_escape }}&amp;body={{ application_body_ko | strip | uri_escape }}"><i class="fa-regular fa-envelope contact-icon" aria-hidden="true"></i>이메일로 지원하기</a></p>
+        <p class="contact-note">메일 앱에서 작성 양식이 열립니다. 발송 전에 제출 서류를 첨부해주세요.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="hiring-section" aria-labelledby="hiring-title-ko">
+    <h2 id="hiring-title-ko" class="hiring-heading">함께할 연구자를 모집합니다</h2>
+    <p class="hiring-intro">로봇 학습, 전신 제어, 물리적 상호작용을 함께 연구할 분을 찾습니다.<br><span style="font-size:.875rem;color:#666;">현재 박사과정 학생은 모집하지 않습니다.</span></p>
+    <div class="hiring-grid">
+      <article class="hiring-card">
+        <h3>박사후연구원 · 석사과정</h3>
+        <div class="hiring-topic">
+          <h4>로봇 학습</h4>
+          <ul>
+            <li>시각 기반 행동 정책 및 모방학습</li>
+            <li>시각·언어·행동(VLA) 모델</li>
+          </ul>
+        </div>
+        <div class="hiring-topic">
+          <h4>휴머노이드 및 전신 제어</h4>
+          <ul>
+            <li>전신 제어 및 동작 계획</li>
+            <li>강화학습 기반 보행</li>
+          </ul>
+        </div>
+        <div class="hiring-topic">
+          <h4>물리적 상호작용</h4>
+          <ul>
+            <li>접촉 기반 조작 및 힘 제어</li>
+            <li>촉각 센싱</li>
+          </ul>
+        </div>
+        <p class="hiring-background"><strong>지원 배경 및 요건</strong><br>박사후연구원: 관련 분야 박사학위 및 로봇 제어·학습 연구 경험<br>석사과정: 관련 분야 학사학위, Python/C++ 활용 능력 및 KIST 연계 대학원 과정 지원 자격</p>
+      </article>
+      <article class="hiring-card">
+        <h3>연구 인턴 · 대학 현장실습생</h3>
+        <div class="hiring-topic">
+          <h4>로봇 학습 및 데이터 수집</h4>
+          <ul>
+            <li>원격조작 및 로봇 시연 데이터 수집</li>
+            <li>로봇 조작을 위한 모방학습</li>
+          </ul>
+        </div>
+        <div class="hiring-topic">
+          <h4>로봇 시스템 및 실험</h4>
+          <ul>
+            <li>로봇 제어 및 시뮬레이션</li>
+            <li>하드웨어 통합 및 실제 로봇 실험</li>
+          </ul>
+        </div>
+        <p class="hiring-background"><strong>지원 배경 및 요건</strong><br>공학·컴퓨터 관련 전공 재학생 또는 최근 졸업자로, 기초 Python 또는 C++ 활용 능력을 갖춘 분<br>현장실습 지원자는 대학의 현장실습 프로그램에 참여할 수 있어야 합니다.</p>
+      </article>
+    </div>
+    <div class="hiring-footer">
+      <a href="{{ '/research/' | relative_url }}">연구 분야와 시연 영상 보기 <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  </div>
 </div>
+
+<script>
+(() => {
+  const root = document.querySelector('.contact-page');
+  const switcher = document.querySelector('.contact-language-switch');
+  const panels = root.querySelectorAll('[data-contact-lang]');
+  const header = root.closest('.post').querySelector('.post-header');
+  const labels = {
+    en: ['Contact', 'Get in touch with the PIER Lab at KIST.'],
+    ko: ['연락처', 'KIST PIER Lab의 위치와 지원 방법을 안내합니다.']
+  };
+  const key = 'pier-contact-language';
+  const valid = value => value === 'en' || value === 'ko';
+  function selectedLanguage() {
+    const query = new URL(window.location.href).searchParams.get('lang');
+    if (valid(query)) return query;
+    try { const saved = localStorage.getItem(key); if (valid(saved)) return saved; } catch (_) {}
+    return 'en';
+  }
+  function render(language) {
+    panels.forEach(panel => { panel.hidden = panel.dataset.contactLang !== language; });
+    switcher.querySelectorAll('button').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.language === language));
+    });
+    header.querySelector('.post-title').textContent = labels[language][0];
+    header.querySelector('.post-description').textContent = labels[language][1];
+    header.lang = language;
+    document.title = labels[language][0] + ' | PIER Lab';
+    const hash = window.location.hash;
+    if (hash) {
+      const id = hash.slice(1).replace(/-ko$/, '') + (language === 'ko' ? '-ko' : '');
+      const target = document.getElementById(id);
+      if (target && root.contains(target)) {
+        const url = new URL(window.location.href); url.hash = id;
+        history.replaceState(null, '', url);
+      }
+    }
+  }
+  switcher.addEventListener('click', event => {
+    const button = event.target.closest('button[data-language]');
+    if (!button) return;
+    const language = button.dataset.language;
+    const url = new URL(window.location.href); url.searchParams.set('lang', language);
+    history.replaceState(null, '', url);
+    try { localStorage.setItem(key, language); } catch (_) {}
+    render(language);
+  });
+  render(selectedLanguage());
+  switcher.hidden = false;
+  window.addEventListener('popstate', () => render(selectedLanguage()));
+})();
+</script>
