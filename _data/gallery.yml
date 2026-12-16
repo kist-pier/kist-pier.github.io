@@ -1,6 +1,12 @@
 photos:
   # Sorted by date descending (newest first)
 
+  - image: "/assets/img/gallery/2026-12-16_2026_kist_ai_robotics_institute_year_end_event_poster_sessi\
+      o.jpg"
+    caption: "2026 KIST AI & Robotics Institute Year-End Event — Poster Session"
+    category: "conferences"
+    date: "2026-12-16"
+
   - image: "/assets/img/gallery/2026-12-11_happy_birthday_to_seungwon.jpg"
     caption: "Happy Birthday to Seungwon"
     category: "lab-life"
