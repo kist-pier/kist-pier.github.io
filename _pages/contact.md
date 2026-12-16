@@ -72,8 +72,8 @@ Intended entry semester (e.g. 2027 spring):
 Research interests (select any):
 - Learning-based whole-body humanoid teleoperation
 - Perceptive locomotion over challenging terrain
-- Tactile and force sensing for contact-rich manipulation
-- Quantization of Vision-Language-Action (VLA) models
+- Tactile- and Force-based manipulation for contact-rich tasks
+- Model Compression and Inference Acceleration for Vision-Language-Action (VLA) Models
 Selected topic(s):
 
 Research statement (150-300 words):
@@ -162,7 +162,7 @@ Your Name{% endcapture %}
       </details>
       <details class="hiring-opening">
         <summary>
-          <h3>Tactile and force sensing for contact-rich manipulation</h3>
+          <h3>Tactile- and Force-based manipulation for contact-rich tasks</h3>
           <div class="hiring-positions" aria-label="Open positions">
             <span class="position-label">Position</span>
             <div class="position-options">
@@ -184,7 +184,7 @@ Your Name{% endcapture %}
       </details>
       <details class="hiring-opening">
         <summary>
-          <h3>Quantization of Vision-Language-Action (VLA) models</h3>
+          <h3>Model Compression and Inference Acceleration for Vision-Language-Action (VLA) Models</h3>
           <div class="hiring-positions" aria-label="Open positions">
             <span class="position-label">Position</span>
             <div class="position-options">
