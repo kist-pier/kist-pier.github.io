@@ -1,6 +1,11 @@
 photos:
   # Sorted by date descending (newest first)
 
+  - image: "/assets/img/gallery/2026-12-17_2026_kist_air_lab_group_dinner.jpg"
+    caption: "2026 KIST AIR Lab Group Dinner"
+    category: "lab-life"
+    date: "2026-12-17"
+
   - image: "/assets/img/gallery/2026-12-16_2026_kist_ai_robotics_institute_year_end_event_poster_sessi\
       o.jpg"
     caption: "2026 KIST AI & Robotics Institute Year-End Event — Poster Session"
@@ -51,7 +56,7 @@ photos:
     date: "2026-02-05"
 
   - image: "/assets/img/gallery/2026-01-09_kist_air_lab_dinner.jpg"
-    caption: "KIST AIR Lab Group Dinner"
+    caption: "2025 KIST AIR Lab Group Dinner"
     category: "lab-life"
     date: "2026-01-09"
 
