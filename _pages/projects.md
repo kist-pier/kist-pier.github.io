@@ -10,7 +10,7 @@ nav_order: 1
 <div class="research-page" data-reveal-group="research">
 
   {% for area in site.data.research_areas.areas %}
-  <div class="research-detail-card scroll-reveal">
+  <div class="research-detail-card scroll-reveal" id="{{ area.title | slugify }}">
     <div class="research-detail-header">
       <span class="research-detail-icon"><i class="{{ area.icon | escape }}"></i></span>
       <h3>{{ area.title | escape }}</h3>

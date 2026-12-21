@@ -336,7 +336,15 @@ nav.navbar {
   }
 }
 
-// Research preview cards — NO left border
+.research-detail-card[id] { scroll-margin-top: 7.25rem; }
+
+a.research-preview-card {
+  cursor: pointer;
+  text-decoration: none;
+  h3::after { content: " →"; color: $primary; }
+  p { font-weight: 400; }
+  &:focus-visible { outline: 3px solid $primary; outline-offset: 3px; }
+}
 .research-preview-card {
   background: white;
   border-radius: 14px;

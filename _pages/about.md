@@ -44,11 +44,11 @@ social: false
     <div class="research-grid" data-reveal-group="home-research">
 
       {% for area in site.data.research_areas.areas %}
-      <div class="research-preview-card scroll-reveal">
-        <div class="research-icon"><i class="{{ area.icon | escape }}"></i></div>
+      <a class="research-preview-card" href="/research/#{{ area.title | slugify }}">
+        <div class="research-icon" aria-hidden="true"><i class="{{ area.icon | escape }}"></i></div>
         <h3>{{ area.title | escape }}</h3>
         <p>{{ area.summary | escape }}</p>
-      </div>
+      </a>
       {% endfor %}
 
     </div>
