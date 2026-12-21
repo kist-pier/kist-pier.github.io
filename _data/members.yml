@@ -145,6 +145,14 @@ undergrad:
     email: "wonseok.choi@kist.re.kr"
     github: "https://github.com/seok-AI"
     cv: /assets/pdf/wonseok_choi_cv.pdf
+  - id: "undergrad-yeonoh-koh"
+    name_en: "Yeonoh Koh"
+    name_ko: "고연오"
+    role: "Undergraduate Student Researcher"
+    education: []
+    research_areas:
+      - "피지컬 ai"
+    email: "u260583@kist.re.kr"
 
 alumni:
   intern_alumni:
