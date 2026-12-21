@@ -150,9 +150,11 @@ undergrad:
     name_ko: "고연오"
     role: "Undergraduate Student Researcher"
     education:
-      - "B.S. in Computer Science, Korea University"
+      - "Department of Computer Science, Korea University"
     research_areas:
-      - "Humanoid Whole-Body Control, Learning-based Locomotion, Sim-to-Real Transfer"
+      - "Humanoid Whole-Body Control"
+      - "Learning-based Locomotion"
+      - "Sim-to-Real Transfer"
     email: "u260583@kist.re.kr"
     github: "https://github.com/yeono1220"
     image: /assets/img/members/yeonoh_koh.jpg
