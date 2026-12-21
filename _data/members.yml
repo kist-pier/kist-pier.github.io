@@ -149,10 +149,13 @@ undergrad:
     name_en: "Yeonoh Koh"
     name_ko: "고연오"
     role: "Undergraduate Student Researcher"
-    education: []
+    education:
+      - "B.S. in Computer Science, Korea University"
     research_areas:
-      - "Physical AI"
+      - "Humanoid Whole-Body Control, Learning-based Locomotion, Sim-to-Real Transfer"
     email: "u260583@kist.re.kr"
+    github: "https://github.com/yeono1220"
+    image: /assets/img/members/yeonoh_koh.jpg
 
 alumni:
   intern_alumni:
