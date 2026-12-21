@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-21'
 papers:
   WveMircAAAAJ:0EnyYjriUFMC:
     citations: 16
@@ -22,11 +22,11 @@ papers:
     title: Reactive Self-Collision Avoidance for a Differentially Driven Mobile Manipulator
     year: '2021'
   WveMircAAAAJ:UebtZRa9Y70C:
-    citations: 18
+    citations: 19
     title: 'Intuitive and Interactive Robotic Avatar System for Tele-Existence: TEAM SNU in the ANA Avatar XPRIZE Finals'
     year: '2025'
   WveMircAAAAJ:WF5omc3nYNoC:
-    citations: 42
+    citations: 43
     title: Motion Planning for Closed-Chain Constraints Based on Probabilistic Roadmap With Improved Connectivity
     year: '2022'
   WveMircAAAAJ:Y0pCki6q_DkC:
