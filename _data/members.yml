@@ -136,6 +136,7 @@ research_interns:
     email: "eunyeol0703@gmail.com"
     education: []
     research_areas: []
+    image: /assets/img/members/eunyeol_kim.jpg
 
 undergrad:
   - id: "undergrad-wonseok-choi"
