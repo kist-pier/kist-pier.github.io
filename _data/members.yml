@@ -133,6 +133,9 @@ research_interns:
     name_en: "Eunyeol Kim"
     name_ko: "김은열"
     role: "Visiting Research Student"
+    email: "eunyeol0703@gmail.com"
+    education: []
+    research_areas: []
 
 undergrad:
   - id: "undergrad-wonseok-choi"
