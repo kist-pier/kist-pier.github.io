@@ -134,7 +134,8 @@ research_interns:
     name_ko: "김은열"
     role: "Visiting Research Student"
     email: "eunyeol0703@gmail.com"
-    education: []
+    education:
+      - "B.S. in Robot Convergence, Hanyang University ERICA (Graduated: 2025)"
     research_areas: []
     image: /assets/img/members/eunyeol_kim.jpg
 
