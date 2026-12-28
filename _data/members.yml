@@ -122,13 +122,17 @@ research_interns:
   - id: "intern-minsob-kim"
     name_en: "Minseob Kim"
     name_ko: "김민섭"
-    role: "Intern Researcher"
+    role: "Visiting Research Student"
     education:
       - "Department of Mechanical Engineering, Konkuk University"
     research_areas:
       - "Embodied AI-based Humanoid Tactile Sensing"
     email: "chrisgeorge080402@gmail.com"
     image: /assets/img/members/minsob_kim.jpg
+  - id: "intern-eunyeol-kim"
+    name_en: "Eunyeol Kim"
+    name_ko: "김은열"
+    role: "Visiting Research Student"
 
 undergrad:
   - id: "undergrad-wonseok-choi"
