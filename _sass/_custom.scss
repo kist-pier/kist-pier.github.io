@@ -2539,14 +2539,15 @@ html[data-theme="dark"] .publications ol.bibliography li a.citation-link {
   }
 }
 
-.alumni-table a.alumni-shop-link {
-  color: inherit;
-  text-decoration: none;
+.alumni-table tbody td:first-child a {
+  &, &:link, &:visited, &:hover, &:focus, &:active {
+    color: inherit !important;
+    text-decoration: none;
+  }
 
-  &:hover,
   &:focus-visible {
-    color: var(--global-theme-color);
-    text-decoration: underline;
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
   }
 }
 
