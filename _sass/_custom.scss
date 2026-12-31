@@ -202,8 +202,19 @@ nav.navbar {
 // 5. HERO SECTION
 // ─────────────────────────────────────────────────────────────────────────────
 
+@keyframes pier-hero-enter {
+  from { opacity: 0; transform: translateY(14px); }
+}
+
 .hero-section {
-  background: linear-gradient(135deg, #1a1a2e 0%, $primary 50%, $primary-light 100%);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 48% 115% at 100% 0%, rgba(140, 195, 255, .26), transparent 66%),
+    radial-gradient(ellipse 44% 115% at 75% 110%, rgba(89, 52, 160, .38), transparent 70%),
+    radial-gradient(ellipse 45% 100% at 0 0, rgba(8, 15, 43, .58), transparent 70%),
+    linear-gradient(135deg, #1a1a2e, $primary 50%, $primary-light);
   color: white !important;
   padding: 80px 1.5rem 70px;
 
@@ -225,11 +236,47 @@ nav.navbar {
   }
 
   .hero-desc {
+    strong { color: white !important; -webkit-text-fill-color: white; }
     font-size: 1.05rem;
     color: rgba(255, 255, 255, 0.9) !important;
     max-width: 720px;
     line-height: 1.8;
     margin-bottom: 2rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-left > * { animation: pier-hero-enter .7s cubic-bezier(.2,.7,.25,1) backwards; }
+    .hero-left > h1 { animation-delay: .05s; }
+    .hero-desc { animation-delay: .13s; }
+    .hero-buttons { animation-delay: .22s; }
+    .hero-right { animation: pier-hero-enter .8s .12s ease-out backwards; }
+  }
+
+  @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    &::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      top: 0;
+      left: 0;
+      width: 720px;
+      height: 720px;
+      border-radius: 50%;
+      background: radial-gradient(circle closest-side, rgba(106, 170, 255, .22), transparent 72%);
+      transform: translate3d(var(--light-x, 0px), var(--light-y, 0px), 0) translate(-50%, -50%);
+      opacity: 0;
+      transition: opacity .5s ease;
+    }
+
+    &[data-lit]::before { opacity: 1; }
+    .hero-logo-right {
+      transition: transform .5s ease, filter .5s ease;
+      &:hover {
+        transform: translateY(-6px);
+        filter: drop-shadow(0 16px 32px rgba(5, 12, 44, .52));
+      }
+    }
   }
 
   // Two-column layout: text left, logo right
@@ -254,6 +301,7 @@ nav.navbar {
   .hero-logo-right {
     width: 260px;
     height: auto;
+    border-radius: 18px;
     filter: drop-shadow(0 8px 32px rgba(0, 0, 0, 0.35));
   }
 
@@ -286,9 +334,10 @@ nav.navbar {
     text-decoration: none;
     transition: $transition;
 
-    &:hover {
-      transform: translateY(-2px);
-      text-decoration: none;
+    &:hover { text-decoration: none; }
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      &:hover { transform: translateY(-3px); }
+      &:active { transform: scale(.97); }
     }
 
     &.primary {
@@ -296,7 +345,7 @@ nav.navbar {
       color: $primary;
 
       &:hover {
-        box-shadow: 0 4px 15px rgba(45, 58, 140, 0.3);
+        box-shadow: 0 14px 30px rgba(5, 12, 44, .38);
       }
     }
 
@@ -1917,6 +1966,13 @@ ninja-keys {
   .navbar-logo-img {
     height: 80px;
     width: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(20, 37, 80, .1);
+  }
+
+  @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .navbar-logo-img { transition: transform .35s cubic-bezier(.2,.7,.25,1); }
+    &:hover .navbar-logo-img { transform: rotate(-6deg) scale(1.06); }
   }
 
   .navbar-logo-text {
@@ -1928,10 +1984,6 @@ ninja-keys {
     line-height: 1;
   }
 
-  &:hover {
-    opacity: 0.85;
-    text-decoration: none !important;
-  }
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
