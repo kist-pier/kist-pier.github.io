@@ -201,6 +201,7 @@
     { name: "role", label: "Role", required: true },
     { name: "email", label: "Email" },
     { name: "github", label: "GitHub URL", placeholder: "https://github.com/..." },
+    { name: "website", label: "Website URL", placeholder: "https://..." },
   ];
   const PHOTO_SIZE = 600;
 
@@ -943,6 +944,7 @@
           role: value("role"),
           email: value("email"),
           github: value("github"),
+          website: value("website"),
           cv: value("cv"),
           image: value("image"),
           affiliation: value("affiliation"),

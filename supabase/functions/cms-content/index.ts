@@ -107,8 +107,6 @@ const MEMBER_SELF_OPTIONAL_FIELDS = new Set([
   "cv",
   "affiliation",
   "github",
-  // Neither is on the admin path, so nothing else ever writes or clears these two. Without them
-  // here, a member's first save appends `bio: ""` to their entry and the diff hides the real edit.
   "website",
   "bio",
 ]);
@@ -674,6 +672,7 @@ const MEMBER_OPTIONAL_FIELDS = [
   "image",
   "affiliation",
   "github",
+  "website",
   "cv",
 ] as const;
 
@@ -1054,6 +1053,7 @@ function normalizeAdminMember(value: unknown): AdminMember {
     300,
   );
   member.github = safeUrl(input.github ?? "", "GitHub");
+  if ("website" in input) member.website = safeUrl(input.website, "Website");
   member.cv = safeCv(input.cv ?? "");
   return member;
 }
@@ -1105,6 +1105,7 @@ function memberNode(member: AdminMember): Record<string, unknown> {
   put("research_areas");
   put("email");
   if (member.github) put("github");
+  if (member.website) put("website");
   if (member.cv) put("cv");
   return node;
 }
@@ -1804,6 +1805,8 @@ async function handleAction(
           );
         }
         for (const field of MEMBER_OPTIONAL_FIELDS) {
+          // Older admin clients omit website. Only clear explicitly empty values.
+          if (!(field in member)) continue;
           if (member[field]) {
             document.setIn(
               [section, index, field],

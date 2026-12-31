@@ -4,7 +4,9 @@
   {% assign cv_file = site.static_files | where: "path", person.cv | first %}
 {% endif %}
 
-{% if person.email or person.github or cv_file %}
+{% assign website = person.website | default: "" | strip %}
+{% assign website_scheme = website | slice: 0, 8 | downcase %}
+{% if person.email or person.github or cv_file or website_scheme == "https://" %}
   <div class="member-links" aria-label="{{ person.name_en | escape }} links">
     {% if person.email and person.email != "" %}
       <a href="mailto:{{ person.email | uri_escape }}" class="member-link" aria-label="Email {{ person.name_en | escape }}">
@@ -16,6 +18,12 @@
       <a href="{{ person.github | escape }}" target="_blank" rel="noopener" class="member-link" title="GitHub" aria-label="{{ person.name_en | escape }} on GitHub">
         <i class="fa-brands fa-github"></i>
         <span>GitHub</span>
+      </a>
+    {% endif %}
+    {% if website_scheme == "https://" %}
+      <a href="{{ website | escape }}" target="_blank" rel="noopener noreferrer" class="member-link" aria-label="{{ person.name_en | escape }} personal website">
+        <i class="fa-solid fa-globe" aria-hidden="true"></i>
+        <span>Website</span>
       </a>
     {% endif %}
     {% if cv_file %}
