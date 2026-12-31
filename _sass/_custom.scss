@@ -2570,3 +2570,8 @@ html[data-theme="dark"] .publications ol.bibliography li a.citation-link {
     color: $text-muted;
   }
 }
+
+.publications .translated-title {
+  max-width: 51ch;
+  text-wrap: balance;
+}

@@ -297,6 +297,7 @@ enable_publication_badges:
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
   [
+    title_en,
     abbr,
     abstract,
     additional_info,
