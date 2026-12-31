@@ -140,20 +140,6 @@ research_interns:
     image: /assets/img/members/eunyeol_kim.jpg
 
 undergrad:
-  - id: "undergrad-wonseok-choi"
-    name_en: "Wonseok Choi"
-    name_ko: "최원석"
-    role: "Undergraduate Student Researcher"
-    image: /assets/img/members/wonseok_choi.jpg
-    education:
-      - "Department of Artificial Intelligence, University of Seoul"
-    research_areas:
-      - "Vision-Language-Action (VLA)"
-      - "Latent-Action-Model (LAM)"
-      - "Transfer Learning"
-    email: "wonseok.choi@kist.re.kr"
-    github: "https://github.com/seok-AI"
-    cv: /assets/pdf/wonseok_choi_cv.pdf
   - id: "undergrad-yeonoh-koh"
     name_en: "Yeonoh Koh"
     name_ko: "고연오"
@@ -189,6 +175,13 @@ alumni:
       next_detail: "Joint program with Korea University"
 
   undergrad_alumni:
+    - name_en: "Wonseok Choi"
+      period: "2026.06 ~ 2026.12"
+      affiliation: "Department of Artificial Intelligence, University of Seoul"
+      next: "POSTECH · M.S. program"
+      next_detail: "Graduate School of AI (KT-sponsored)"
+      shop_entry: true
+
     - name_en: "Taehyun Lee"
       period: "2026.03 ~ 2026.06"
       affiliation: "Department of Mechanical and Information Engineering, University of Seoul"
