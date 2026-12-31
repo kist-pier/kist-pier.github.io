@@ -1,6 +1,11 @@
 photos:
   # Sorted by date descending (newest first)
 
+  - image: "/assets/img/gallery/2026-12-31_wonseok_choi_farewell.png"
+    caption: "Farewell to Wonseok Choi (Undergraduate Researcher)"
+    category: "lab-life"
+    date: "2026-12-31"
+
   - image: "/assets/img/gallery/2026-12-17_2026_kist_air_lab_group_dinner.jpg"
     caption: "2026 KIST AIR Lab Group Dinner"
     category: "lab-life"
