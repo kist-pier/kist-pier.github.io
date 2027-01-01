@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-21'
+  last_updated: '2027-01-01'
 papers:
   WveMircAAAAJ:0EnyYjriUFMC:
     citations: 16
@@ -22,7 +22,7 @@ papers:
     title: Reactive Self-Collision Avoidance for a Differentially Driven Mobile Manipulator
     year: '2021'
   WveMircAAAAJ:UebtZRa9Y70C:
-    citations: 19
+    citations: 20
     title: 'Intuitive and Interactive Robotic Avatar System for Tele-Existence: TEAM SNU in the ANA Avatar XPRIZE Finals'
     year: '2025'
   WveMircAAAAJ:WF5omc3nYNoC:
@@ -30,7 +30,7 @@ papers:
     title: Motion Planning for Closed-Chain Constraints Based on Probabilistic Roadmap With Improved Connectivity
     year: '2022'
   WveMircAAAAJ:Y0pCki6q_DkC:
-    citations: 54
+    citations: 55
     title: Contact State Estimation for Peg-in-Hole Assembly Using Gaussian Mixture Model
     year: '2022'
   WveMircAAAAJ:YsMSGLbcyi4C:
@@ -58,7 +58,7 @@ papers:
     title: Task-Oriented Whole-Body Motion Generation Strategy of Mobile Manipulator for Considering Kinematic and Dynamic Constraints
     year: '2023'
   WveMircAAAAJ:u-x6o8ySG0sC:
-    citations: 48
+    citations: 49
     title: Whole-body Control of Non-holonomic Mobile Manipulator Based on Hierarchical Quadratic Programming and Continuous Task Transition
     year: '2019'
   WveMircAAAAJ:u5HHmVD_uO8C:
